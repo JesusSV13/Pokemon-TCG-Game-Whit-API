@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="gameSysteme.js"></script>
+</head>
+<body onload="sistemaJuego()">
+
+
+    <div id="structure">
+
+        <!-- ****** BLOQUE DE CARTAS GANADORAS DE LA MAQUINA ****** -->
+
+        <div id="cartasMachine" class="acumulation_Cards_Block">
+            <div id="totalMachine" class="total_Points">
+                0
+            </div>
+
+            <div id="victori_Cards_Machine" class="block_Victori_Cards">
+
+            </div>
+        </div>
+
+        <!-- ******************************************************* -->
+
+
+
+        <!-- ****** BLOQUE DEL TABLERO DONDE SE JUEGA ****** -->
+
+        <div id="table">
+
+            <div id="tableroMachine" class="funcional_Table">
+
+            </div>
+
+            <div id="tablero">
+                <div id="jugadaMachine" class="block_Played_Card">
+                    jugadaMachine
+                </div>
+
+                <div id="jugadaPlayer" class="block_Played_Card" ondrop="drop(event)" ondragover="allowDrop(event)">
+                    jugadaPlayer
+                </div>
+            </div>
+
+                <div id="tableroPlayer" class="funcional_Table disabled"></div>
+        </div>
+
+        <!-- ******************************************************* -->
+
+
+
+        <!-- ****** BLOQUE DE CARTAS GANADORAS DEL JUGADOR ****** -->
+
+        <div id="cartasPlayer" class="acumulation_Cards_Block">
+            <div id="totalPlayer" class="total_Points">
+                0
+            </div>
+
+            <div id="victori_Cards_Player" draggable="true" class="block_Victori_Cards">
+
+            </div>
+        </div>
+
+        <!-- ******************************************************* -->
+
+    </div>
+
+
+</body>
+</html>
